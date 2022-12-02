@@ -5,7 +5,7 @@
 * **[Commands, Permissions](https://github.com/Oribuin/EternalParkour/wiki/Commands-&-Permissions)**
     * [How do I use this?](https://github.com/Oribuin/EternalParkour/wiki/Commands-&-Permissions#how-do-i-use-this)
     * [Commands](https://github.com/Oribuin/EternalParkour/wiki/Commands-&-Permissions#commands--permissions)
-* **[Placeholders](https://github.com/Oribuin/EternalParkour/wiki/Commands-&-Permissions#placeholderapi-placeholders)**
+* **[Placeholders](https://github.com/Oribuin/EternalParkour/wiki/Placeholders#placeholderapi-placeholders)**
 
 ## Configuration
 * **[Configuration Files](https://github.com/Oribuin/EternalParkour/wiki/Configuration-Files)**
