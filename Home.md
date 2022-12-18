@@ -1,3 +1,5 @@
+![](https://img.oribuin.xyz/eternalparkour/banner.png)
+
 &nbsp;
 
 ### What is EternalParkour?
