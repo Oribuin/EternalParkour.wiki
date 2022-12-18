@@ -26,7 +26,6 @@ Aliases for EternalParkour commands include `/eternalparkour`, All commands and 
 | `/pk edit delfinish <level>` | Removes the finish location for a level | - |
 | `/pk edit delregion <level>` | Removes a region from a level [Requires to stand in the region] | - |
 | `/pk edit delspawn <level>` | Removes the spawn location for a level | - |
-| `/pk edit open <level>` | Opens the level editor gui | - |
 | `/pk edit teleport <level>` | Teleports the player to the level's spawn | - |
 | `/pk edit view <level>` | Toggles the level visualiser | - |
 | `/pk leaderboard <level> <page>` | Displays the leaderboard for a level | eternalparkour.command.leaderboard |
