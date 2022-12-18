@@ -1,5 +1,6 @@
 ## General
 * **[Home](https://github.com/Oribuin/EternalParkour/wiki)**
+    * [Showcase](https://github.com/Oribuin/EternalParkour/wiki/Showcase)
 * **[Installation](https://github.com/Oribuin/EternalParkour/wiki#download--installation)**
     * [Dependencies](https://github.com/Oribuin/EternalParkour/wiki#dependencies)
 * **[Commands, Permissions](https://github.com/Oribuin/EternalParkour/wiki/Commands-&-Permissions)**
