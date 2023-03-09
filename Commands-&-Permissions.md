@@ -13,16 +13,19 @@ Aliases for EternalParkour commands include `/eternalparkour`, All commands and 
 | `/pk`   | Displays the basic command info. | eternalparkour.use |
 | `/pk help` | Displays a list of plugin commands | - |
 | `/pk reload` | Reloads the plugin's files and applies any changes | eternalparkour.reload |
+| `/pk restart` | Teleport back to the start of a level | eternalparkour.command.restart |
+| `/pk teleport` | Teleport to the last checkpoint or the start | eternalparkour.command.teleport |
 | `/pk admin` | Displays the admin command usage | eternalparkour.command.admin |
 | `/pk resetlevel <level>` | Resets every player's progress on a level | eternalparkour.command.admin |
 | `/pk resetuser <player> [level]` | Will reset the player's data for the level if provided, otherwise, all data is removed | eternalparkour.command.admin |
 | `/pk create <level>` | Creates a new level, Requires a level name, will set the level's spawn to the player's location | eternalparkour.command.create |
 | `/pk delete <level>` | Deletes a level | eternalparkour.command.delete |
 | `/pk edit` | Will clear any active editing sessions, Required for all edit commands | eternalparkour.command.edit |
+| `/pk edit addcheckpoint <level>` | Adds a new checkpoint region | - |
 | `/pk edit addfinish <level>` | Sets the finish location for a level [Required to finish a level] | - |
 | `/pk edit addregion <level>` | Adds a region to a level [Required to participate in a level] | - |
 | `/pk edit addspawn <level>` | Sets the spawn location for a level [Required to start a level] | - |
-| `/pk edit checkpoints <level>` | Toggles adding or removing checkpoints | - |
+| `/pk edit delcheckpoint <level>` | Removes the checkpoint region you're standing in. | - |
 | `/pk edit delfinish <level>` | Removes the finish location for a level | - |
 | `/pk edit delregion <level>` | Removes a region from a level [Requires to stand in the region] | - |
 | `/pk edit delspawn <level>` | Removes the spawn location for a level | - |
